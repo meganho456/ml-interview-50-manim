@@ -1,0 +1,9 @@
+media/
+partial_movie_files/
+*.mp4
+*.mp3
+*.wav
+*.mov
+__pycache__/
+.venv/
+.DS_Store

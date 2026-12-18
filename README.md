@@ -7,7 +7,7 @@ loops — built with [Manim](https://www.manim.community/) and Python.
 **Watch:** [ML Interview 50 playlist](https://www.youtube.com/playlist?list=PLF7eZXQjIDdc)
 on [Algorithms Animated by Megan Ho](https://www.youtube.com/@meganhoalgorithms)
 
-This is a personal study project by Megan Ho. Videos 1–25 are published;
+This is a personal study project by Megan Ho. Videos 1–35 are published;
 the full 50-topic curriculum is in [CURRICULUM_50.md](CURRICULUM_50.md).
 The narration is Kokoro `af_heart`, a generic synthetic English voice —
 not Megan's voice and not a clone or imitation of anyone. Examples and
@@ -43,6 +43,16 @@ any employer or course.
 | 23 | Naive Bayes | [Video](https://www.youtube.com/watch?v=QeCeGJGtJX0) | [23](scenes/23-naive-bayes.py) | [Script](scripts/23-naive-bayes.md) |
 | 24 | Support Vector Machines and the Margin | [Video](https://www.youtube.com/watch?v=3ltJx0e-d4w) | [24](scenes/24-svm-margin.py) | [Script](scripts/24-svm-margin.md) |
 | 25 | K-Means Clustering | [Video](https://www.youtube.com/watch?v=xORI4vE-tNM) | [25](scenes/25-kmeans.py) | [Script](scripts/25-kmeans.md) |
+| 26 | PCA and Dimensionality Reduction | [Video](https://www.youtube.com/watch?v=Pv_2Z-YNOds) | [26](scenes/26-pca.py) | [Script](scripts/26-pca.md) |
+| 27 | Neural Networks: Forward Pass and Activations | [Video](https://www.youtube.com/watch?v=2EAq3aVWgac) | [27](scenes/27-neural-networks.py) | [Script](scripts/27-neural-networks.md) |
+| 28 | Backpropagation, Animated | [Video](https://www.youtube.com/watch?v=uP2Z8MG1fqs) | [28](scenes/28-backpropagation.py) | [Script](scripts/28-backpropagation.md) |
+| 29 | Loss Functions: MSE vs Cross-Entropy | [Video](https://www.youtube.com/watch?v=OlA-xBEY_NM) | [29](scenes/29-loss-functions.py) | [Script](scripts/29-loss-functions.md) |
+| 30 | Stochastic vs Batch vs Mini-Batch Gradient Descent | [Video](https://www.youtube.com/watch?v=qg7U-fubRxM) | [30](scenes/30-sgd-variants.py) | [Script](scripts/30-sgd-variants.md) |
+| 31 | Momentum, Adam and Adaptive Optimizers | [Video](https://www.youtube.com/watch?v=NTIcmr1BgsA) | [31](scenes/31-optimizers-adam.py) | [Script](scripts/31-optimizers-adam.md) |
+| 32 | Learning-Rate Schedules and Warmup | [Video](https://www.youtube.com/watch?v=Z7d9Dc5089g) | [32](scenes/32-lr-schedules.py) | [Script](scripts/32-lr-schedules.md) |
+| 33 | Batch Normalization vs Layer Normalization | [Video](https://www.youtube.com/watch?v=Zjz0bNwsvqY) | [33](scenes/33-batch-layer-norm.py) | [Script](scripts/33-batch-layer-norm.md) |
+| 34 | Dropout and Weight Decay | [Video](https://www.youtube.com/watch?v=TO_GPmproAo) | [34](scenes/34-dropout-weight-decay.py) | [Script](scripts/34-dropout-weight-decay.md) |
+| 35 | Vanishing and Exploding Gradients | [Video](https://www.youtube.com/watch?v=8bg9_kb9xug) | [35](scenes/35-vanishing-exploding-gradients.py) | [Script](scripts/35-vanishing-exploding-gradients.md) |
 
 ## What each video includes
 

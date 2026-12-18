@@ -7,7 +7,7 @@ loops — built with [Manim](https://www.manim.community/) and Python.
 **Watch:** [ML Interview 50 playlist](https://www.youtube.com/playlist?list=PLF7eZXQjIDdc)
 on [Algorithms Animated by Megan Ho](https://www.youtube.com/@meganhoalgorithms)
 
-This is a personal study project by Megan Ho. Videos 1–5 are published;
+This is a personal study project by Megan Ho. Videos 1–15 are published;
 the full 50-topic curriculum is in [CURRICULUM_50.md](CURRICULUM_50.md).
 The narration is Kokoro `af_heart`, a generic synthetic English voice —
 not Megan's voice and not a clone or imitation of anyone. Examples and
@@ -23,6 +23,16 @@ any employer or course.
 | 3 | Gradient Descent & Learning Rate | [Video](https://www.youtube.com/watch?v=tsXh3uFE1pI) | [03](scenes/03-gradient-descent.py) | [Script](scripts/03-gradient-descent.md) |
 | 4 | Train/Validation/Test Split & Data Leakage | [Video](https://www.youtube.com/watch?v=HM5d-S3mEVA) | [04](scenes/04-train-val-test-leakage.py) | [Script](scripts/04-train-val-test-leakage.md) |
 | 5 | ROC Curve & AUC | [Video](https://www.youtube.com/watch?v=DriagqAZ-Pk) | [05](scenes/05-roc-auc.py) | [Script](scripts/05-roc-auc.md) |
+| 6 | Overfitting, Underfitting and Regularization: L1 vs L2 | [Video](https://www.youtube.com/watch?v=fauONUZWgV0) | [06](scenes/06-overfitting-regularization.py) | [Script](scripts/06-overfitting-regularization.md) |
+| 7 | Supervised vs Unsupervised vs Reinforcement Learning | [Video](https://www.youtube.com/watch?v=dZle7rtyeTk) | [07](scenes/07-supervised-unsupervised-rl.py) | [Script](scripts/07-supervised-unsupervised-rl.md) |
+| 8 | Parametric vs Non-Parametric Models | [Video](https://www.youtube.com/watch?v=f3TE4FvAH84) | [08](scenes/08-parametric-nonparametric.py) | [Script](scripts/08-parametric-nonparametric.md) |
+| 9 | Confusion Matrix, Accuracy and F1 Score | [Video](https://www.youtube.com/watch?v=eFuyQs8tsDk) | [09](scenes/09-confusion-matrix-f1.py) | [Script](scripts/09-confusion-matrix-f1.md) |
+| 10 | Class Imbalance: Why Accuracy Lies | [Video](https://www.youtube.com/watch?v=SuYhGnMKr9g) | [10](scenes/10-class-imbalance.py) | [Script](scripts/10-class-imbalance.md) |
+| 11 | Cross-Validation: K-Fold, Stratified and Time-Series | [Video](https://www.youtube.com/watch?v=PzRbOg5CXq4) | [11](scenes/11-cross-validation.py) | [Script](scripts/11-cross-validation.md) |
+| 12 | Precision-Recall Curve and Average Precision | [Video](https://www.youtube.com/watch?v=_NaJ_zAGOr4) | [12](scenes/12-pr-curve-ap.py) | [Script](scripts/12-pr-curve-ap.md) |
+| 13 | Calibration: Predicted Probability vs Reality | [Video](https://www.youtube.com/watch?v=aqTjtWk812s) | [13](scenes/13-calibration.py) | [Script](scripts/13-calibration.md) |
+| 14 | A/B Testing for ML Features | [Video](https://www.youtube.com/watch?v=_B3tKbrPACM) | [14](scenes/14-ab-testing-ml.py) | [Script](scripts/14-ab-testing-ml.md) |
+| 15 | Statistical Significance, p-Values and Confidence Intervals | [Video](https://www.youtube.com/watch?v=-Q-qIrMcsl8) | [15](scenes/15-pvalues-ci.py) | [Script](scripts/15-pvalues-ci.md) |
 
 ## What each video includes
 

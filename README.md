@@ -7,7 +7,7 @@ loops — built with [Manim](https://www.manim.community/) and Python.
 **Watch:** [ML Interview 50 playlist](https://www.youtube.com/playlist?list=PLF7eZXQjIDdc)
 on [Algorithms Animated by Megan Ho](https://www.youtube.com/@meganhoalgorithms)
 
-This is a personal study project by Megan Ho. Videos 1–15 are published;
+This is a personal study project by Megan Ho. Videos 1–25 are published;
 the full 50-topic curriculum is in [CURRICULUM_50.md](CURRICULUM_50.md).
 The narration is Kokoro `af_heart`, a generic synthetic English voice —
 not Megan's voice and not a clone or imitation of anyone. Examples and
@@ -33,6 +33,16 @@ any employer or course.
 | 13 | Calibration: Predicted Probability vs Reality | [Video](https://www.youtube.com/watch?v=aqTjtWk812s) | [13](scenes/13-calibration.py) | [Script](scripts/13-calibration.md) |
 | 14 | A/B Testing for ML Features | [Video](https://www.youtube.com/watch?v=_B3tKbrPACM) | [14](scenes/14-ab-testing-ml.py) | [Script](scripts/14-ab-testing-ml.md) |
 | 15 | Statistical Significance, p-Values and Confidence Intervals | [Video](https://www.youtube.com/watch?v=-Q-qIrMcsl8) | [15](scenes/15-pvalues-ci.py) | [Script](scripts/15-pvalues-ci.md) |
+| 16 | Offline vs Online Metrics | [Video](https://www.youtube.com/watch?v=cs4YxEetv3o) | [16](scenes/16-offline-vs-online-metrics.py) | [Script](scripts/16-offline-vs-online-metrics.md) |
+| 17 | Linear Regression and Least Squares | [Video](https://www.youtube.com/watch?v=6anPONrkcOg) | [17](scenes/17-linear-regression.py) | [Script](scripts/17-linear-regression.md) |
+| 18 | Logistic Regression and the Sigmoid | [Video](https://www.youtube.com/watch?v=bOGnKq-HK1o) | [18](scenes/18-logistic-regression.py) | [Script](scripts/18-logistic-regression.md) |
+| 19 | Decision Trees: Splits, Gini and Entropy | [Video](https://www.youtube.com/watch?v=A_fLR3wwM-k) | [19](scenes/19-decision-trees.py) | [Script](scripts/19-decision-trees.md) |
+| 20 | Random Forests and Bagging | [Video](https://www.youtube.com/watch?v=sM3GJBudLLM) | [20](scenes/20-random-forests.py) | [Script](scripts/20-random-forests.md) |
+| 21 | Gradient Boosting and XGBoost Intuition | [Video](https://www.youtube.com/watch?v=E2n1XDRQemk) | [21](scenes/21-gradient-boosting.py) | [Script](scripts/21-gradient-boosting.md) |
+| 22 | k-Nearest Neighbors and the Curse of Dimensionality | [Video](https://www.youtube.com/watch?v=Nxsf-zz_0MI) | [22](scenes/22-knn-curse-dimensionality.py) | [Script](scripts/22-knn-curse-dimensionality.md) |
+| 23 | Naive Bayes | [Video](https://www.youtube.com/watch?v=QeCeGJGtJX0) | [23](scenes/23-naive-bayes.py) | [Script](scripts/23-naive-bayes.md) |
+| 24 | Support Vector Machines and the Margin | [Video](https://www.youtube.com/watch?v=3ltJx0e-d4w) | [24](scenes/24-svm-margin.py) | [Script](scripts/24-svm-margin.md) |
+| 25 | K-Means Clustering | [Video](https://www.youtube.com/watch?v=xORI4vE-tNM) | [25](scenes/25-kmeans.py) | [Script](scripts/25-kmeans.md) |
 
 ## What each video includes
 

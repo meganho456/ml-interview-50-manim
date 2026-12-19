@@ -7,8 +7,8 @@ loops — built with [Manim](https://www.manim.community/) and Python.
 **Watch:** [ML Interview 50 playlist](https://www.youtube.com/playlist?list=PLF7eZXQjIDdc)
 on [Algorithms Animated by Megan Ho](https://www.youtube.com/@meganhoalgorithms)
 
-This is a personal study project by Megan Ho. Videos 1–45 are published;
-the full 50-topic curriculum is in [CURRICULUM_50.md](CURRICULUM_50.md).
+This is a personal study project by Megan Ho. All 50 videos are published — the series is complete.
+The full 50-topic curriculum is in [CURRICULUM_50.md](CURRICULUM_50.md).
 The narration is Kokoro `af_heart`, a generic synthetic English voice —
 not Megan's voice and not a clone or imitation of anyone. Examples and
 code are original. This project is not affiliated with or endorsed by
@@ -63,6 +63,11 @@ any employer or course.
 | 43 | Recommendation Systems: Collaborative vs Content-Based | [Video](https://www.youtube.com/watch?v=fOW4upnB0Tc) | [43](scenes/43-recommenders.py) | [Script](scripts/43-recommenders.md) |
 | 44 | Ranking Metrics: NDCG, MAP and MRR | [Video](https://www.youtube.com/watch?v=IwKInBL0XgU) | [44](scenes/44-ranking-metrics.py) | [Script](scripts/44-ranking-metrics.md) |
 | 45 | Embeddings and Vector Search | [Video](https://www.youtube.com/watch?v=EnvRyKySIF8) | [45](scenes/45-embeddings-vector-search.py) | [Script](scripts/45-embeddings-vector-search.md) |
+| 46 | Transformers and Attention, Interview Version | [Video](https://www.youtube.com/watch?v=TsuPAQ9U9fM) | [46](scenes/46-transformers-attention.py) | [Script](scripts/46-transformers-attention.md) |
+| 47 | RAG Pipelines End to End | [Video](https://www.youtube.com/watch?v=zYgKGspHDQs) | [47](scenes/47-rag-pipelines.py) | [Script](scripts/47-rag-pipelines.md) |
+| 48 | Fine-Tuning vs Prompting vs RAG | [Video](https://www.youtube.com/watch?v=I6M--07YUmw) | [48](scenes/48-finetuning-prompting-rag.py) | [Script](scripts/48-finetuning-prompting-rag.md) |
+| 49 | ML System Design: Fraud Detection | [Video](https://www.youtube.com/watch?v=PqX6EVs4vL8) | [49](scenes/49-fraud-detection-design.py) | [Script](scripts/49-fraud-detection-design.md) |
+| 50 | ML System Design: Feed Ranking and Interview Playbook | [Video](https://www.youtube.com/watch?v=deAr6OZ9hBI) | [50](scenes/50-feed-ranking-playbook.py) | [Script](scripts/50-feed-ranking-playbook.md) |
 
 ## What each video includes
 

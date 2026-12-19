@@ -7,7 +7,7 @@ loops — built with [Manim](https://www.manim.community/) and Python.
 **Watch:** [ML Interview 50 playlist](https://www.youtube.com/playlist?list=PLF7eZXQjIDdc)
 on [Algorithms Animated by Megan Ho](https://www.youtube.com/@meganhoalgorithms)
 
-This is a personal study project by Megan Ho. Videos 1–35 are published;
+This is a personal study project by Megan Ho. Videos 1–45 are published;
 the full 50-topic curriculum is in [CURRICULUM_50.md](CURRICULUM_50.md).
 The narration is Kokoro `af_heart`, a generic synthetic English voice —
 not Megan's voice and not a clone or imitation of anyone. Examples and
@@ -53,6 +53,16 @@ any employer or course.
 | 33 | Batch Normalization vs Layer Normalization | [Video](https://www.youtube.com/watch?v=Zjz0bNwsvqY) | [33](scenes/33-batch-layer-norm.py) | [Script](scripts/33-batch-layer-norm.md) |
 | 34 | Dropout and Weight Decay | [Video](https://www.youtube.com/watch?v=TO_GPmproAo) | [34](scenes/34-dropout-weight-decay.py) | [Script](scripts/34-dropout-weight-decay.md) |
 | 35 | Vanishing and Exploding Gradients | [Video](https://www.youtube.com/watch?v=8bg9_kb9xug) | [35](scenes/35-vanishing-exploding-gradients.py) | [Script](scripts/35-vanishing-exploding-gradients.md) |
+| 36 | Early Stopping and Checkpointing | [Video](https://www.youtube.com/watch?v=xvR4JV2GKPc) | [36](scenes/36-early-stopping.py) | [Script](scripts/36-early-stopping.md) |
+| 37 | Feature Engineering and Encoding Categoricals | [Video](https://www.youtube.com/watch?v=Yhf6uAeDUB0) | [37](scenes/37-feature-engineering.py) | [Script](scripts/37-feature-engineering.md) |
+| 38 | Scaling: Standardization vs Normalization | [Video](https://www.youtube.com/watch?v=lVhkJvissJo) | [38](scenes/38-scaling.py) | [Script](scripts/38-scaling.md) |
+| 39 | Handling Missing Data and Outliers | [Video](https://www.youtube.com/watch?v=V2h-Ffrbl0w) | [39](scenes/39-missing-data-outliers.py) | [Script](scripts/39-missing-data-outliers.md) |
+| 40 | Train/Serving Skew | [Video](https://www.youtube.com/watch?v=TCRj1jVOTNw) | [40](scenes/40-train-serving-skew.py) | [Script](scripts/40-train-serving-skew.md) |
+| 41 | Data Drift and Concept Drift | [Video](https://www.youtube.com/watch?v=O0FFeRXIyok) | [41](scenes/41-data-concept-drift.py) | [Script](scripts/41-data-concept-drift.md) |
+| 42 | Label Noise and Weak Supervision | [Video](https://www.youtube.com/watch?v=RLevuj7oJ60) | [42](scenes/42-label-noise.py) | [Script](scripts/42-label-noise.md) |
+| 43 | Recommendation Systems: Collaborative vs Content-Based | [Video](https://www.youtube.com/watch?v=fOW4upnB0Tc) | [43](scenes/43-recommenders.py) | [Script](scripts/43-recommenders.md) |
+| 44 | Ranking Metrics: NDCG, MAP and MRR | [Video](https://www.youtube.com/watch?v=IwKInBL0XgU) | [44](scenes/44-ranking-metrics.py) | [Script](scripts/44-ranking-metrics.md) |
+| 45 | Embeddings and Vector Search | [Video](https://www.youtube.com/watch?v=EnvRyKySIF8) | [45](scenes/45-embeddings-vector-search.py) | [Script](scripts/45-embeddings-vector-search.md) |
 
 ## What each video includes
 
